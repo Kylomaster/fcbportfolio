@@ -1,0 +1,99 @@
+<!-- Informs the browser that this is a html file -->
+<!DOCTYPE html> 
+<!-- The code written in html tags is an html code -->
+<html>
+	<!-- head tag - contains elements that cannot be seen on the web page and contains the configuration or information about our website -->
+	<head>
+		<!-- meta tag - contains information that will be used for our webpage -->
+		<meta charset="utf-8">
+		<!-- this meta tag is use for mobile responsiveness-->
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<!-- title is use to set the name of the webpage -->
+		<title>Kylo | Web Developer Portfolio</title>
+
+		<!-- fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Roboto&display=swap" rel="stylesheet">
+
+		<!-- bootstrap -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+		<!-- connect external css -->
+		<link rel="stylesheet" type="text/css" href="./index.css">
+	</head>
+
+	<!-- body tag - contains the elements or components that will be visible in our webpage -->
+	<body>
+		<!-- div element is used to create a container in our webpage. It is used to group elements -->
+			<!-- class is an example of an attribute -->
+			<!-- class attribute is used to identify our element -->
+				<!-- attributes are additional properties that we add to our elements -->
+		<div class="container-fluid">
+			<!-- section is also the same with div, they only have different name -->
+			<!-- semantic - section, easy to understand -->
+			<!-- non semantic - div, terms that are difficult to understand-->
+			<!-- Id - attribute, identification, unique -->
+			<!-- mt-5 - margin-top 5 = 3 rem -->
+			<section id="landing" class="text-center mt-5">
+				<!-- heading element -->
+				<!-- h1 is used to create header elements -->
+				<!-- we have 6 types of headers -> sub headers h1 -> h6 -->
+				<h1>Full Stack Web Developer</h1>
+
+				<!--paragraph elements -->
+				<p>hi! my name is <strong>Kylo</strong> and I love building things from scratch</p>
+
+				<!-- image -->
+					<!-- img comes with an attribute: src -->
+						<!-- src attribute -> source, this is where we define the url of the image that will be shown with the img tag -->
+						<!-- ./ -> that on the same folder-->
+				<!-- block element - can change dimension, consumes the available space -->
+				<!-- inline element - cannot change dimension, consumes the needed space -->
+				<!-- inline-block element -->
+				<img id="profile" class="img-fluid" src="./images/profile.jpg">
+
+				<!-- anchor allow us to add a url that will redirect us to another page of our website or another website-->
+				<!-- href attribute -> hypertext reference -->
+				<!-- This defines the destination we will be redirecting -->
+				<a class="btn btn-success btn-lg mt-3" href="mailto:lordkylo4@gmail.com">Let's work together!</a>
+
+			</section>
+		</div>
+
+		<!-- footer element - contains footers -->
+		<footer class="fixed-bottom">
+			<!-- target = '_blank' -> this is use so that when the hyperlink is click, a new tab will open -->
+			<a href="https://www.bible.com/verse-of-the-day" target="_blank">
+				<i class="fa-solid fa-globe"></i>
+			</a>
+
+			<a href="https://www.facebook.com/kyloman.12" target="_blank">
+				<i class="fa-brands fa-facebook"></i>
+			</a>
+
+			<a href="https://x.com/SkyeDev1275" target="_blank">
+				<i class="fa-brands fa-twitter"></i>
+			</a>
+
+			<a href="https://www.instagram.com/itsmekyloo/" target="_blank">
+				<i class="fa-brands fa-instagram"></i>
+			</a>
+
+			<a href="https://www.tiktok.com/@kylomancy" target="_blank">
+				<i class="fa-brands fa-tiktok"></i>
+			</a>
+
+			<a href="https://www.youtube.com/@kylo1275" target="_blank">
+				<i class="fa-brands fa-youtube"></i>
+			</a>
+		</footer>
+
+		<!-- Font Awesome -->
+		<script src="https://kit.fontawesome.com/dcadc0b10a.js" crossorigin="anonymous"></script>
+
+		<!-- bootstrap -->
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+	</body>
+</html>
